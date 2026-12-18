@@ -1,16 +1,18 @@
-## Hi there 👋
+<!-- markdownlint-disable MD041 -->
 
-<!--
-**ProtoSavant/ProtoSavant** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- 👋 Hi, I’m ProtoSavant
+- 🗣️ I can communicate in Bengali and English
+- 👀 I’m interested in Free and Open Source Software
+- 🌱 I’m currently learning the fundamentals of UI/UX Design, typesetting with Typst, and version control with Git.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## GitHub Stats
+
+[![ProtoSavant's GitHub Stats](https://github-stats-extended.vercel.app/api?username=ProtoSavant&theme=catppuccin_latte&show_icons=true&include_all_commits=true)](https://github.com/ProtoSavant#gh-light-mode-only)
+
+[![ProtoSavant's GitHub Stats](https://github-stats-extended.vercel.app/api?username=ProtoSavant&theme=catppuccin_mocha&show_icons=true&include_all_commits=true)](https://github.com/ProtoSavant#gh-dark-mode-only)
+
+---
+
+![Profile Views](https://komarev.com/ghpvc/?username=ProtoSavant&style=for-the-badge)
